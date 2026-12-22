@@ -1,0 +1,55 @@
+<h1>Dashboard</h1>
+
+@if (loading()) {
+<p>Loading...</p>
+} @else if (error()) {
+<p>{{ error() }}</p>
+} @else if (data(); as d) {
+
+<div class="cards">
+  <div class="card">
+    <h3>Total Pizza</h3>
+    <p>{{ d.totalProducts }}</p>
+  </div>
+
+  <div class="card">
+    <h3>Total Orders</h3>
+    <p>{{ d.totalOrders }}</p>
+  </div>
+
+  <div class="card">
+    <h3>Total Revenue</h3>
+    <p>₹{{ d.totalRevenue }}</p>
+  </div>
+
+  <div class="card">
+    <h3>Low Stock</h3>
+    <p>{{ d.lowStockCount }}</p>
+  </div>
+</div>
+
+<h2>Low Stock Pizza</h2>
+
+  @if (d.lowStockItems.length === 0) {
+<p>Koi pizza low stock me nahi hai.</p>
+  } @else {
+<table>
+  <thead>
+    <tr>
+      <th>Name</th>
+      <th>Stock</th>
+      <th>Price</th>
+    </tr>
+  </thead>
+  <tbody>
+    @for (item of d.lowStockItems; track item.name) {
+    <tr>
+      <td>{{ item.name }}</td>
+      <td>{{ item.stock }}</td>
+      <td>₹{{ item.price }}</td>
+    </tr>
+    }
+  </tbody>
+</table>
+  }
+}

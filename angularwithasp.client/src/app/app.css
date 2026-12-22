@@ -1,14 +1,59 @@
-﻿:host {
-    max-width: 1280px;
-    padding: 2rem;
-    text-align: center;
+:host {
+  display: block;
+  text-align: center;
+  font-family: 'Segoe UI', Arial;
 }
 
-th, td {
-    padding-left: 1rem;
-    padding-right: 1rem;
+.shine {
+  font-size: 50px;
+  font-weight: 800;
+  margin: 20px 0 10px;
+  background: linear-gradient(90deg, #0d1b6e, #4a0072, #ad1457, #0d1b6e);
+  filter: drop-shadow(0 3px 8px rgba(74, 0, 114, 0.65));
+  background-size: 200% auto;
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  animation: shine 3s linear infinite;
+  letter-spacing: 1px;
+ 
 }
 
-table {
-    margin: 0 auto;
+@keyframes shine {
+  to {
+    background-position: 200% center;
+  }
+}
+
+nav {
+  margin: 10px 0 16px;
+}
+
+  nav a {
+    display: inline-block;
+    margin: 0 6px;
+    padding: 10px 20px;
+    border-radius: 999px;
+    background: #fff3e0;
+    color: #e64a19;
+    font-weight: 700;
+    text-decoration: none;
+    transition: 0.2s;
+  }
+
+    nav a:hover {
+      background: #ffe0b2;
+      transform: translateY(-2px);
+    }
+
+    nav a.active {
+      background: #ff5722;
+      color: white;
+      box-shadow: 0 4px 14px rgba(255, 87, 34, 0.5);
+    }
+
+hr {
+  border: none;
+  height: 2px;
+  background: linear-gradient(90deg, transparent, #ff9800, transparent);
 }

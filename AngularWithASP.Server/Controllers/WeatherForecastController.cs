@@ -1,6 +1,6 @@
 using Microsoft.AspNetCore.Mvc;
-
-namespace AngularWithASP.Server.Controllers
+using AngularWithASP.Server;
+namespace PizzaDeliveryAPI.Controllers
 {
     [ApiController]
     [Route("[controller]")]

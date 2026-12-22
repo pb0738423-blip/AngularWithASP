@@ -1,0 +1,22 @@
+:host {
+  display: block;
+  text-align: center;
+  font-family: 'Segoe UI', Arial;
+  padding: 20px;
+}
+
+table {
+  margin: 0 auto;
+  border-collapse: collapse;
+  background: white;
+}
+
+th {
+  background: #ff5722;
+  color: white;
+  padding: 10px 14px;
+}
+
+td {
+  padding: 8px 14px;
+}

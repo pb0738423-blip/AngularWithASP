@@ -1,0 +1,30 @@
+:host {
+  display: block;
+  text-align: center;
+  font-family: 'Segoe UI', Arial;
+}
+
+.weather-box {
+  padding: 30px;
+  border-radius: 16px;
+  transition: background 0.5s;
+}
+
+table {
+  margin: 0 auto;
+  border-collapse: collapse;
+  background: white;
+}
+
+th {
+  background: #1976d2;
+  color: white;
+  padding: 10px 18px;
+  text-align: center;
+}
+
+td {
+  padding: 8px 18px;
+  border-bottom: 1px solid #eee;
+  text-align: center;
+}
