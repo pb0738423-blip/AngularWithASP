@@ -1,0 +1,24 @@
+h2 {
+  text-align: center;
+}
+
+table {
+  margin: 20px auto;
+  border-collapse: collapse;
+  background: white;
+}
+
+th, td {
+  border: 1px solid #ddd;
+  padding: 10px 16px;
+  text-align: left;
+}
+
+th {
+  background: #ff6b35;
+  color: white;
+}
+
+tr:nth-child(even) {
+  background: #fff3ec;
+}

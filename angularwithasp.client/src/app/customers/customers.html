@@ -1,0 +1,34 @@
+<h2>Customers</h2>
+
+@if (loading()) {
+<p>Loading...</p>
+} @else if (error()) {
+<p>{{ error() }}</p>
+} @else if (customers().length === 0) {
+<p>Abhi koi customer nahi hai.</p>
+} @else {
+<table>
+  <thead>
+    <tr>
+      <th>Name</th>
+      <th>Phone</th>
+      <th>Address</th>
+      <th>Total Orders</th>
+      <th>Total Spent</th>
+      <th>Last Order</th>
+    </tr>
+  </thead>
+  <tbody>
+    @for (c of customers(); track c.phone) {
+    <tr>
+      <td>{{ c.customerName }}</td>
+      <td>{{ c.phone }}</td>
+      <td>{{ c.address }}</td>
+      <td>{{ c.totalOrders }}</td>
+      <td>Rs. {{ c.totalSpent }}</td>
+      <td>{{ c.lastOrder.slice(0, 10) }}</td>
+    </tr>
+    }
+  </tbody>
+</table>
+}
